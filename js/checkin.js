@@ -4,7 +4,7 @@
 // CONFIGURAZIONE: incollare in API_URL l'URL dell'App web di Google Apps Script (finisce con /exec).
 // Finché API_URL è vuoto la pagina funziona in DEMO con dati finti: aprire /nv-demo2027 o checkin.html?codice=nv-demo2027.
 (function () {
-  var API_URL = '';
+  var API_URL = 'https://script.google.com/macros/s/AKfycbxdARHb5wgOLycdGcB6cPdXAngBA54QQTO3_WCoNsDH1vq-sCrkpE89wCb0K06yfyLd/exec';
 
   var CODE_RE = /nv-[a-z0-9]{8}/i;
   var DEMO = {

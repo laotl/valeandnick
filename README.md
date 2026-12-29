@@ -17,7 +17,7 @@ Sito statico: HTML + CSS + JavaScript, senza framework e senza build. Si apre an
 | `js/alghero.js` | Dati dei luoghi (array `raw`) e logica di mappa/filtri |
 | `js/regali.js` | Apre il riquadro del bonifico e gestisce i pulsanti «Copia» |
 | `strumenti/inserisci-iban.js` | Inserisce IBAN e intestatari durante la pubblicazione su Netlify (vedi "IBAN") |
-| `js/checkin.js` | Logica del check-in (in alto `API_URL` da compilare) |
+| `js/checkin.js` | Logica del check-in (in alto `API_URL`, indirizzo dello script del foglio Google) |
 | `GUIDA-CHECKIN.md` | Guida passo passo: foglio Google, Apps Script, Netlify, invio link |
 | `fonts/` | Ticketing e Skyfont in formato `.woff2` (solo lettere latine, circa 31 KB in tutto); `.ttf` e `.otf` originali come riserva |
 
@@ -25,7 +25,7 @@ Sito statico: HTML + CSS + JavaScript, senza framework e senza build. Si apre an
 Netlify, dominio nickandvale.world, con HTTPS attivo. I link personali funzionano grazie a `_redirects`, che è specifico di Netlify.
 
 ## Da completare prima di andare online
-1. **Check-in**: seguire `GUIDA-CHECKIN.md` (foglio Google + Apps Script, poi incollare l'URL in `API_URL` di `js/checkin.js`). Senza URL la pagina resta in modalità demo e non salva.
+1. **Check-in**: collegato al foglio Google di Nicola tramite `API_URL` in `js/checkin.js` (vedi `GUIDA-CHECKIN.md`). Se `API_URL` viene svuotato la pagina torna in modalità demo e non salva.
 2. **Segnaposto tra parentesi quadre** `[...]`: IBAN e intestatari in `regali.html` (non scriverli nella repo, che è pubblica: vedi "IBAN"), alberghi convenzionati, navetta e parcheggi, bus/taxi aeroporto, dress code, contatto.
 3. **Luoghi in `alghero.js`**: spiagge, luoghi e ristoranti sono una prima selezione con etichetta "PROPOSTA · DA CONFERMARE"; i pin sono indicativi (mappa non in scala). Per togliere l'etichetta, eliminare `tag: P` dal luogo.
 4. **Font**: Skyfont ha licenza NonCommercial (ok per uso personale, da verificare); verificare anche la licenza di Ticketing prima della pubblicazione.
